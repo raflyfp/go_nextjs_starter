@@ -53,7 +53,7 @@ export default function Home() {
 
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             Starter pack untuk project pribadi maupun portfolio dengan
-            Pure Go (<code>net/http</code>) dan Next.js App Router.
+            Golang (<code>net/http</code>) dan Next.js App Router.
           </p>
 
           {/* Backend Status */}
@@ -100,25 +100,7 @@ export default function Home() {
 
         {/* Features */}
         <div className="grid w-full gap-4 sm:grid-cols-2">
-          {[
-            "Pure Go net/http",
-            "Next.js App Router",
-            "JWT Authentication",
-            "PostgreSQL Ready",
-          ].map((feature) => (
-            <div
-              key={feature}
-              className="rounded-2xl border border-zinc-200 p-4 dark:border-zinc-800"
-            >
-              <h3 className="font-medium text-black dark:text-zinc-50">
-                {feature}
-              </h3>
-
-              <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-                Included in this starter pack.
-              </p>
-            </div>
-          ))}
+          
         </div>
       </main>
     </div>
