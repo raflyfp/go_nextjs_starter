@@ -4,6 +4,8 @@ import (
 	"log"
 	"net/http"
 
+	"github.com/raflyfp/golang-nextjs-starter/backend/config"
+	"github.com/raflyfp/golang-nextjs-starter/backend/middleware"
 	"github.com/raflyfp/golang-nextjs-starter/backend/routes"
 )
 
@@ -26,12 +28,16 @@ func enableCORS(next http.Handler) http.Handler {
 }
 
 func main() {
+	config.ConnectDatabase()
+
 	mux := routes.RegisterRoutes()
 
 	log.Println("Server running on :8080")
 
-	err := http.ListenAndServe(":8080", enableCORS(mux))
-	if err != nil {
-		log.Fatal(err)
-	}
+	log.Fatal(
+		http.ListenAndServe(
+			":8080",
+			middleware.CORS(mux),
+		),
+	)
 }

@@ -11,5 +11,8 @@ func RegisterRoutes() *http.ServeMux {
 
 	mux.HandleFunc("GET /ping", controllers.Ping)
 
+	mux.HandleFunc("POST /users", controllers.CreateUser)
+	mux.HandleFunc("GET /users", controllers.GetUsers)
+
 	return mux
 }
