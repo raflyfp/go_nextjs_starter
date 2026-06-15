@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.local
+
+# Node
+frontend/node_modules
+frontend/.next
+
+# Go
+backend/tmp
+backend/bin
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
